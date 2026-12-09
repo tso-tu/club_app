@@ -1,0 +1,30 @@
+name: raven
+description: RAVEN — reception desk recorder for computer clubs.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: '>=3.47.5'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Shift recording in chunks.
+  record: ^6.2.1
+  # Uploading chunks to the club server.
+  http: ^1.2.0
+  # Chunk queue: audio stays on the phone until the server accepts it.
+  path_provider: ^2.1.5
+  shared_preferences: ^2.3.5
+  uuid: ^4.5.1
+  # Battery level shown on the shift screen.
+  battery_plus: ^6.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
